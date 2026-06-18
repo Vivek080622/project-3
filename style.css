@@ -1,0 +1,37 @@
+body {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    background-color: #f5f0e8;
+    color: #2c1810;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #800000;
+    background-color: #f0e6d2;
+    text-align: center;
+}
+
+table {
+    background-color: #fffaf3;
+    font-size: 18px;
+    color: #2c1810;
+    margin: auto;
+}
+
+caption {
+    font-size: 30px;
+    color: #a52a2a;
+    background-color: #f0e6d2;
+}
+
+th {
+    background-color: #800000;
+    color: white;
+    font-size: 22px;
+}
+
+td {
+    font-size: 18px;
+}
